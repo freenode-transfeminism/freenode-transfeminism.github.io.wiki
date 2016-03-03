@@ -2,8 +2,8 @@ Proposed rules for ##transfeminism, comment + add, lets try and get some consens
 
 * No transmisogny!
 * Zero bigotry. STRICTLY ENFORCED. (no racism, sexism, homophobia, transphobia, etc...)
-* /Should we list these explicitly for intersectional purposes? A comprehensive list might be too long though?/
-* /Does this include stuff like respectability politics? That's usually an unholy combo of the above./
+* _Should we list these explicitly for intersectional purposes? A comprehensive list might be too long though?_
+* _Does this include stuff like respectability politics? That's usually an unholy combo of the above._
 * No stalking
 * Check with ops before bringing bots into the channel (the answer is probably no)
 * Add appropriate content warnings for links.
